@@ -1,0 +1,2 @@
+Dash,S001,123,060527140101,dash@gmail.com,0125559077,Kuala Lumpur,student
+Chen Min Zhi,S002,159753,070612140236,minzhi@hotmail.com,0126586541,Kuala Lumpur,student

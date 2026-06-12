@@ -1,0 +1,9 @@
+===== PAYMENT RECEIPT =====
+Date: 2025-07-10
+Student: S001
+Payment Method: Touch 'n Go eWallet
+Payment Date: 2025-07-10
+Amount Paid: RM 300.00
+Status: Pending
+===========================
+

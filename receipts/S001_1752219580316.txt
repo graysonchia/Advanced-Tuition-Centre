@@ -1,0 +1,8 @@
+===== PAYMENT RECEIPT =====
+Date: 2025-07-11
+Student: S001
+Amount Paid: RM 12334.00
+Status: PAID
+Original Due Date: 2025-08-11
+===========================
+

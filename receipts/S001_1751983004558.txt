@@ -1,0 +1,9 @@
+===== PAYMENT RECEIPT =====
+Date: 2025-07-08
+Student: S001
+Payment Method: Online Banking
+Payment Date: 08 July 2025
+Amount Paid: RM 600.00
+Status: Pending
+===========================
+

@@ -1,0 +1,9 @@
+===== PAYMENT RECEIPT =====
+Date: 2025-07-09
+Student: S001
+Payment Method: Manual Entry
+Payment Date: 2025-07-09
+Amount Paid: RM 300.00
+Status: UNPAID
+===========================
+

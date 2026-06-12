@@ -1,0 +1,5 @@
+Chan Cin Yang,Cin,123,970324140521,cinyang@gmail.com,0175469541,Johor,receptionist
+Grayson Chia,Grayson,123,020102545741,grayson@hotmail.com,0145412622,KL sentral,tutor
+Chang Chi Yong,CYChang,admin123,123456-78-9012,CYadmin@gmail.com,012-3456789,1/5 Jalan Pandan Admin,admin
+Sam Kai,Sam,123,651032.,sam@hotmail.com,0123456789,Johor,receptionist
+Leow Wai Hao,Wai,123,940212140256,waihao@hotmail.com,0127895466,Kuala Lumpur,tutor

@@ -1,0 +1,3 @@
+Dash,"S001","060527140101","dash@gmail.com","0125559077","Kuala Lumpur","Form 1","Bahasa Melayu,Math,Mora","January"
+Chen Min Zhi,"S002","070612140236","minzhi@hotmail.com","0126586541","Kuala Lumpur","Form 1","Bahasa Malayu, Math, Moral","January"
+
